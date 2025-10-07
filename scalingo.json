@@ -1,0 +1,14 @@
+{
+  "name": "OpenSearch Dashboards",
+  "description": "OpenSearch Dashboards is the user interface that lets you visualize your OpenSearch data",
+  "website": "https://docs.opensearch.org/latest/dashboards/",
+  "repository": "https://github.com/Scalingo/opensearch-dashboards-scalingo",
+  "env": {
+    "BUILDPACK_URL": {
+      "description": "URL of the buildpack to use.",
+      "value": "https://github.com/Scalingo/opensearch-dashboards-buildpack",
+      "required": true
+    }
+  },
+  "addons": ["opensearch:opensearch-starter-1024"]
+}
